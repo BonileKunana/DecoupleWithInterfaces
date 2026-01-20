@@ -1,0 +1,14 @@
+C:\Users\bonile.kunana\TrainingProjects2\DecoupleWithInterfaces\bin\Debug\net10.0\DecoupleWithInterfaces.exe
+C:\Users\bonile.kunana\TrainingProjects2\DecoupleWithInterfaces\bin\Debug\net10.0\DecoupleWithInterfaces.deps.json
+C:\Users\bonile.kunana\TrainingProjects2\DecoupleWithInterfaces\bin\Debug\net10.0\DecoupleWithInterfaces.runtimeconfig.json
+C:\Users\bonile.kunana\TrainingProjects2\DecoupleWithInterfaces\bin\Debug\net10.0\DecoupleWithInterfaces.dll
+C:\Users\bonile.kunana\TrainingProjects2\DecoupleWithInterfaces\bin\Debug\net10.0\DecoupleWithInterfaces.pdb
+C:\Users\bonile.kunana\TrainingProjects2\DecoupleWithInterfaces\obj\Debug\net10.0\DecoupleWithInterfaces.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\bonile.kunana\TrainingProjects2\DecoupleWithInterfaces\obj\Debug\net10.0\DecoupleWithInterfaces.AssemblyInfoInputs.cache
+C:\Users\bonile.kunana\TrainingProjects2\DecoupleWithInterfaces\obj\Debug\net10.0\DecoupleWithInterfaces.AssemblyInfo.cs
+C:\Users\bonile.kunana\TrainingProjects2\DecoupleWithInterfaces\obj\Debug\net10.0\DecoupleWithInterfaces.csproj.CoreCompileInputs.cache
+C:\Users\bonile.kunana\TrainingProjects2\DecoupleWithInterfaces\obj\Debug\net10.0\DecoupleWithInterfaces.dll
+C:\Users\bonile.kunana\TrainingProjects2\DecoupleWithInterfaces\obj\Debug\net10.0\refint\DecoupleWithInterfaces.dll
+C:\Users\bonile.kunana\TrainingProjects2\DecoupleWithInterfaces\obj\Debug\net10.0\DecoupleWithInterfaces.pdb
+C:\Users\bonile.kunana\TrainingProjects2\DecoupleWithInterfaces\obj\Debug\net10.0\DecoupleWithInterfaces.genruntimeconfig.cache
+C:\Users\bonile.kunana\TrainingProjects2\DecoupleWithInterfaces\obj\Debug\net10.0\ref\DecoupleWithInterfaces.dll
